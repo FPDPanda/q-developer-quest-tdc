@@ -1,0 +1,13 @@
+{
+  "name": "jogo-damas",
+  "version": "1.0.0",
+  "description": "Jogo de damas interativo com IA",
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "start": "python3 server.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
